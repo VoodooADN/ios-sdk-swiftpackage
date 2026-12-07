@@ -36,8 +36,8 @@ let package = Package(
 )
 
 enum Constants {
-    static var voodooADNURL: String { "https://framework.voodoo-adn.com/iOS/sdk/4.31.0/VoodooAdn.zip"}
-    static var voodooADNChecksum: String { "1ee3f739a362435a032947b6c0313a9288043d08654fd995019af9dd2c9513e2" }
+    static var voodooADNURL: String { "https://framework.voodoo-adn.com/iOS/sdk/4.31.1/VoodooAdn.zip"}
+    static var voodooADNChecksum: String { "8958c679f1be40e8ff9644cf1e026157738db9df17ee2811c3757ccfc02c15e5" }
     static var voodooADNName: String { "VoodooAdn" }
     static var voodooADNTargetName: String { "VoodooAdnTarget" }
     static var OMSDKVoodooURL: String { "https://framework.voodoo-adn.com/omsdk/ios/1.6.9/OMSDK_Voodooio.zip"}
